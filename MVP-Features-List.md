@@ -22,11 +22,13 @@
 - Users can delete items from order
 
 ## 5. Checkout
-- Users can checkout an order of items
+- Users can checkout an order of items _via a 3rd-Party API?_
 - Based on user's board selection, user will be prompted with wine pairing based on board's taste profile
 
-## #. Production README
+## BONUS. Group delivery
+- User can deliver same order to multiple addresses and pay all 
 
+## #. Production README
 - Brief explanation of what the app is and does
 - How to start development environment
 - Technologies used
