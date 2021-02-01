@@ -1,4 +1,4 @@
-Hi, welcome to Charkoots wiki page.
+**Charkoots**
 
 _" Host your next best virtual happy hour with Charkoots! Customize your favorite charcuterie board or select from our tastefully curated board, and we will tell you perfect wines to enjoy with it. It's that simple! "_ -- Daniel Chin, Developer
 
