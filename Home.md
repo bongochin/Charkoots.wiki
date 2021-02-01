@@ -5,7 +5,6 @@ _" Host your next best virtual happy hour with Charkoots! Customize your favorit
 With growing demands of improving WFH (Work from Home) culture, companies will need to find ways to keep their cabin-fevered team members happy and engaged. **Charkoots** is an web application that allows users to curate custom charcuterie board for their team and purchase with wine pairing recommendations based on selection.
 
 
-_An application designed for programmers to get away from their desks and connect with other developers at fun events!_
 
 ## [MVP Feature List] 
 - List of features needed for the minimum viable product, MVP
