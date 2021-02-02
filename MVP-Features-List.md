@@ -1,5 +1,3 @@
-# Minimum Viable Product (MVP) Feature List
-
 ## 1. Hosting on Heroku
 
 - Deliver live application to users via hosting service
