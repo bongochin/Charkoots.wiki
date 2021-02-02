@@ -26,6 +26,9 @@
 ## BONUS. Group delivery
 - User can deliver same order to multiple addresses and pay all 
 
+## BONUS. Order again
+- User can pull up previous order and customize and order again
+
 ## #. Production README
 - Brief explanation of what the app is and does
 - How to start development environment
