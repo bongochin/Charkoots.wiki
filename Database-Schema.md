@@ -1,6 +1,7 @@
 # Schema for PostgresQL using SQLAlchemy ORM
 
 
+
 ## `Users`
 
 | Column Name          | Data Type    | Details                   |
