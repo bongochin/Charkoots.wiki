@@ -1,6 +1,7 @@
 ![image](https://user-images.githubusercontent.com/67714242/106552020-8153b580-64e4-11eb-83a5-efd04a1d537c.png)
-_DbDesigner.net_
-[DbDesigner.net]: https://app.dbdesigner.net/designer/schema/390085
+_[Designed via DbDesigner.net](https://app.dbdesigner.net/designer/schema/390085)_
+
+
 
 ## `Users`
 
