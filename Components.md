@@ -77,7 +77,7 @@
    - `ADD TO ORDER` button to skip custom ordering sequence, redirect to `/orders/:id/wine`
    - `CUSTOMIZE` button to initiate custom ordering sequence, with board items pre-selected
 
-### Ordering Sequence `/orders/`
+### Ordering Sequence `/orders`
 - Popup window to create new Charkoots board or Customize existing board:
    1. Progress bar of board items
    1. Visual representation of each board items rendering
