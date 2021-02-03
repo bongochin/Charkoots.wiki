@@ -1,0 +1,1 @@
+![curated-page](https://github.com/bongochin/Charkoots/blob/main/Wireframe/Home/Menu/Curated.png)
