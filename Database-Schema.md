@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/67714242/106552020-8153b580-64e4-11eb-83a5-efd04a1d537c.png)
+![Screen Shot 2021-02-02 at 7 29 51 PM](https://user-images.githubusercontent.com/67714242/106680742-18744800-658d-11eb-8349-84df8d3fa2f8.png)
 _[Designed via DbDesigner.net](https://app.dbdesigner.net/designer/schema/390085)_
 
 
@@ -65,6 +65,7 @@ _[Designed via DbDesigner.net](https://app.dbdesigner.net/designer/schema/390085
 | `id`                 | integer      | not null, primary key     |
 | `board_name`         | string       | not null, unique          |
 | `board_description`  | textarea     |                           |
+| `board_cost`         | integer      |                           |
 | `meat1`              | integer      | not null, foreign key     |
 | `meat2`              | integer      | not null, foreign key     |
 | `meat3`              | integer      | not null, foreign key     |
@@ -111,6 +112,7 @@ _[Designed via DbDesigner.net](https://app.dbdesigner.net/designer/schema/390085
 | `wine_name`          | string(50)   | not null, unique          |
 | `wine_image`         | string(1000) | not null                  |
 | `wine_description`   | textarea     |                           |
+| `wine_cost`          | integer      |                           |
 | `boldness`           | integer      | not null                  |
 | `sharpness`          | integer      | not null                  |
 | `saltiness`          | integer      | not null                  |
