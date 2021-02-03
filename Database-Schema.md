@@ -1,7 +1,7 @@
 ![Screen Shot 2021-02-02 at 7 29 51 PM](https://user-images.githubusercontent.com/67714242/106680742-18744800-658d-11eb-8349-84df8d3fa2f8.png)
 _[Designed via DbDesigner.net](https://app.dbdesigner.net/designer/schema/390085)_
 
-Navigate to:
+Quick Links:
 - [Users](#users)
 - [Orders](#orders)
 - [Users_Orders](#users_orders)
