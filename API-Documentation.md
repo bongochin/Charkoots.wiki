@@ -58,13 +58,17 @@ _Creates a new user and logs them into the application_
 
 #### Body Parameters
 
-| Parameter         | Type     | Description                         | Notes                        |
-| :---------------- | :------- | :---------------------------------- | :--------------------------- |
-| `username`        | `string40` | Desired `username` of the new user  | required, unique                     |
-| `email`           | `string` | Desired `email` of the new user     | required, unique                    |
-| `password`        | `string` | Desired `password` of the new user  | required                     |
-| `zipcode`        | `string` | Desired `password` of the new user  | required                     |
-| `inage_url`        | `string` | Url path to desired image of the new user  | required                     |
+| Parameter     | Type      | Description                         | Notes             |
+| :------------ | :-------- | :---------------------------------- | :-----------------|
+| `email`       | `string`  | Desired `email` of the new user     | required, unique  |
+| `password`    | `string`  | Desired `password` of the new user  | required          |
+| `first_name`  | `string`  | `first_name` of the new user        | required          |
+| `last_name`   | `string`  | `first_name` of the new user        | required          |
+| `address1`    | `string`  | `address1` of the new user          | required          |
+| `address2`    | `string`  | `address2` of the new user          | required          |
+| `city`        | `string`  | `city` of the new user              | required          |
+| `state`       | `string`  | `state` of the new user             | required          |
+| `zipcode`     | `integer` | `zipcode` of the new user           | required          |
 
 
 #### Returns
@@ -178,7 +182,7 @@ _Returns a single order submitted from a single user_
 | Parameter  | Type | Description                        | Notes    |
 | :--------- | :--- | :----------------------------------| :------- |
 | `id1`      | `ID` | `id` of the user                   | required |
-| `id2`      | `ID` | `id` of the order to add           | required |
+| `id2`      | `ID` | `id` of the order to retrieve      | required |
 
 #### Returns
 
@@ -509,7 +513,7 @@ _Retrieves all the board items for a single board_
 
 #### Returns
 
-Returns an array of [board_item object](#board_item-object)s if successful,
+Returns an array of [board_items object](#board_items-object)s if successful,
 and returns an [errors object](#errors-object) otherwise
 
 ---
@@ -521,8 +525,14 @@ and returns an [errors object](#errors-object) otherwise
 ```json
 {
   "id": 1,
-  "username": "zagreus",
-  "email": "zagreus@codezvous.com"
+  "email": "mace_windu@charkoots.com",
+  "first_name": "Mace",
+  "last_name": "Windu",
+  "address1": "1600 Temple Rd",
+  "address2": "Suite 16",
+  "City": "Coruscant",
+  "State": "NJ",
+  "zipcode": "07913"
 }
 ```
 
@@ -531,8 +541,14 @@ and returns an [errors object](#errors-object) otherwise
 ```json
 {
   "id": 1,
-  "username": "zagreus",
-  "email": "zagreus@codezvous.com"
+  "email": "mace_windu@charkoots.com",
+  "first_name": "Mace",
+  "last_name": "Windu",
+  "address1": "1600 Temple Rd",
+  "address2": "Suite 16",
+  "City": "Coruscant",
+  "State": "NJ",
+  "zipcode": "07913"
 }
 ```
 
@@ -556,69 +572,79 @@ and returns an [errors object](#errors-object) otherwise
 
 ```json
 {
-  "errors": "errors message here"
+  "errors": "Error occured"
 }
 ```
 
-### order Object
+### Order Object
 
 ```json
 {
   "id": 41,
-  "order_name": "Super Duper Javascript order of Austin",
-  "description": "We are passionate about Javascript and coming together as a order!",
-  "city": "Austin",
-  "state": "TX",
-  "zip_code": 78704,
-  "is_active": "active",
-  "image_url": "https://picsum.photos/id/{img_num}/600/337",
-  "leader_id": 1,
+  "board_id": 1,
+  "wine_id": 1,
+  "shipping_address1": "1600 Temple Rd",
+  "shipping_address2": "Suite 16",
+  "shipping_City": "Coruscant",
+  "shipping_State": "NJ",
+  "shipping_zipcode": "07913"
   "createdAt": "2020-10-18T20:26:34.256Z",
   "updatedAt": "2020-10-18T20:26:34.256Z",
 }
 ```
 
-### board Object
+### Board Object
 
 ```json
 {
   "id": 23,
-  "board_name": "Showing of The Social Network",
-  "description": "Come join us to watch The Social Network starring Jesse Eisenberg depicting Mark Zuckerberg and the triumphs and trials of starting Facebook",
-  "address": "275 Easton Town Center",
-  "city": "Austin",
-  "state": "TX",
-  "zip_code": 78704,
-  "order_id": 41,
-  "type": "Workshop",
-  "start_time": "2021-04-12 12:05:00",
-  "end_time": "2021-04-12 14:50:00",
+  "board_name": "Mama Maglione",
+  "board_description": "We don't know who she is, but doesn't she sound so warm and hospitable? Ingredients: Prosciutto, Soppressata, Pepperoni, Gouda, Manchego, Gruyere, Croccatini, Olives, Pistachio, Fig Jam"
+  "meat1": 1,
+  "meat2": 4,
+  "meat3": 6,
+  "cheese1": 3,
+  "cheese2": 6,
+  "cheese3": 4,
+  "cracker": 1,
+  "fruit": 6,
+  "nut": 3,
+  "spread": 3,
   "createdAt": "2020-10-18T20:26:34.256Z",
   "updatedAt": "2020-10-18T20:26:34.256Z",
 }
 ```
 
-### RSVP Object
+### Board_Items Object
 
 ```json
 {
-  "id": 17,
-  "user_id": 41,
-  "board_id": 23,
-  "createdAt": "2020-10-18T20:26:34.256Z",
-  "updatedAt": "2020-10-18T20:26:34.256Z",
+  "id": 10,
+  "item_type": "meats",
+  "item_name": "Prosciutto",
+  "item_image": "https://www.parmashop.com/media/catalog/product//p/r/prosciutto_di_parma_piece_sliced.jpg",
+  "item_description": "a thinly-sliced Italian dry-cured ham. Slap a few of the leftovers on a hot griddle, and you got yourself an amazing breakfast, but who has leftovers?",
+  "boldness": 4,
+  "sharpness": 1,
+  "saltiness": 5,
+  "spiciness": 0,
+  "sweetness": 1
 }
 ```
 
-### Comment Object
+### Wine Object
 
 ```json
 {
-  "id": 87,
-  "user_id": 41,
-  "board_id": 23,
-  "description": "My favorite movie! Can't wait to meetup with everyone again.",
-  "createdAt": "2020-10-18T20:26:34.256Z",
-  "updatedAt": "2020-10-18T20:26:34.256Z",
+  "id": 10,
+  "wine_type": "cabernet",
+  "wine_name": "Chateau Lafite Pauilac",
+  "wine_image" "https://media.winefolly.com/chateau-laftite-rothschild-1982-best-bordeaux-history.jpg",
+  "wine_description": "How can we afford this wine at this price? Easy, it's called wishful thinking. Taste Profile: Bold, Tannic, Dry, Acidic with Oaky, Earthy, Blackfruit notes",
+  "boldness": 4,
+  "sharpness": 5,
+  "saltiness": 0,
+  "spiciness": 2,
+  "sweetness": 1
 }
 ```
