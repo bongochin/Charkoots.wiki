@@ -26,7 +26,7 @@ Endpoints for the `Users` resource:
   - [Retrieve All Orders from a Single User](#retrieve-all-orders-from-a-single-user) - `GET /api/users/:id/orders`
   - [Retrieve a Single Order from a Single User](#retrieve-a-single-order-from-a-single-user) - `GET /api/users/:id/orders`
   - [Add an Order to a User](#add-an-order-to-a-user) - `POST /api/users/:id/orders`
-  - [Delete a User Order](#delete-a-user-order) - `DELETE /api/users/:id/orders`
+  - [Delete an User Order](#delete-an-user-order) - `DELETE /api/users/:id/orders`
 
 ---
 
@@ -171,7 +171,7 @@ and returns an [errors object](#errors-object) otherwise.
 
 ---
 
-### Retrieve a Single Order from a Single User
+### Retrieve Single Order from Single User
 
 _Returns a single order submitted from a single user_
 
@@ -211,7 +211,7 @@ and returns an [errors object](#errors-object) otherwise.
 
 ---
 
-### Delete a User Order
+### Delete an User Order
 
 _Creates an association between an order and a user_
 
