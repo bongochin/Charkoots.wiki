@@ -15,9 +15,6 @@ With growing demands of improving WFH (Work from Home) culture, companies will n
 ## [API Documentation]
 - API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
-## [Front End Routes]
-- Routes that return an HTML page that the user can interact with
-
 ## [Components]
 - React Components used within project
 
@@ -28,8 +25,6 @@ With growing demands of improving WFH (Work from Home) culture, companies will n
 [User Stories and Acceptance Criteria]: ./User-Stories-and-Acceptance-Criteria
 
 [Database Schema]: ./Database-Schema
-
-[Front End Routes]: ./Front-End-Routes
 
 [API Documentation]: ./Api-Documentation
 
